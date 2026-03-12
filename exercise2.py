@@ -4,9 +4,8 @@ import re
 
 # initialize the generator
 def generator_numbers(text: str):
-    list_num = re.findall(r"\d\d*\.*\d*\d", text)
+    list_num = re.findall(r" \d+\.*\d+ ", text)
     yield list_num 
-    
 
 # initialize the function
 def sum_profit(text: str, func: Callable):
